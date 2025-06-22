@@ -8,7 +8,7 @@ int iabs(int x) { return (x < 0) ? -x : x; }
 // C-style % operation: a == (a / b) * b + (a % b)
 
 // Euclidian division
-int eu_mod(x, y) {
+int eu_mod(int x, int y) {
   int r;
   assert(y != 0);
   r = x % y;
