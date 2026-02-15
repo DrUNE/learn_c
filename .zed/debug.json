@@ -37,4 +37,21 @@
     "request": "launch",
     "adapter": "CodeLLDB", // GDB is available on non arm macs as well as linux
   },
+  {
+    "label": "Build & Debug $ZED_FILE",
+    "build": {
+      "command": "/usr/bin/clang",
+      "args": [
+        "-fcolor-diagnostics",
+        "-fansi-escape-codes",
+        "-g",
+        "-o",
+        "./bin/$ZED_STEM",
+        "$ZED_FILE",
+      ],
+    },
+    "program": "$ZED_WORKTREE_ROOT/bin/$ZED_STEM",
+    "request": "launch",
+    "adapter": "CodeLLDB", // GDB is available on non arm macs as well as linux
+  },
 ]
