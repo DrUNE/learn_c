@@ -4,41 +4,7 @@
 // see: https://zed.dev/docs/debugger
 [
   {
-    "label": "Build & Debug s_1_1_gcd",
-    "build": {
-      "command": "/usr/bin/clang",
-      "args": [
-        "-fcolor-diagnostics",
-        "-fansi-escape-codes",
-        "-g",
-        "-o",
-        "./bin/s_1_1_gcd",
-        "./mfti_practice/s_1_1_gcd.c",
-      ],
-    },
-    "program": "$ZED_WORKTREE_ROOT/bin/s_1_1_gcd",
-    "request": "launch",
-    "adapter": "CodeLLDB", // GDB is available on non arm macs as well as linux
-  },
-  {
-    "label": "Build & Debug s_1_3_fib",
-    "build": {
-      "command": "/usr/bin/clang",
-      "args": [
-        "-fcolor-diagnostics",
-        "-fansi-escape-codes",
-        "-g",
-        "-o",
-        "./bin/s_1_3_fib",
-        "./mfti_practice/s_1_3_fib.c",
-      ],
-    },
-    "program": "$ZED_WORKTREE_ROOT/bin/s_1_3_fib",
-    "request": "launch",
-    "adapter": "CodeLLDB", // GDB is available on non arm macs as well as linux
-  },
-  {
-    "label": "Build & Debug $ZED_FILE",
+    "label": "Build & Debug current file",
     "build": {
       "command": "/usr/bin/clang",
       "args": [
@@ -47,7 +13,7 @@
         "-g",
         "-o",
         "./bin/$ZED_STEM",
-        "$ZED_FILE",
+        "$ZED_FILE", //currrent open file
       ],
     },
     "program": "$ZED_WORKTREE_ROOT/bin/$ZED_STEM",
